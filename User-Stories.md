@@ -14,7 +14,7 @@ Log Out - Users who are logged in can log out and be directed to the splash page
 
 # Videos (Tuts)
 
-FULL CRUD
+* FULL CRUD
 Logged in users, including the Demo user, can clearly see a button that allows them to create an image post.
 This button will show them a form to input all information needed: image url (or aws later), and a description. A submit button will successfully create the image post once all fields are filled out properly; validations will ensure that data is legitimate, and an error warning will be displayed when it is not.
 
@@ -36,7 +36,7 @@ Logged in users will be able to delete image posts that only they have created.
 
 
 # Commenting on Tuts 
-FULL CRUD
+* FULL CRUD
 Logged in users, including the Demo user, can clearly see a comment field that allows them to comment on a Tut video.
 A post button will activate when a comment field is no longer empty. This button will successfully allow users to post comments.
 All users can read comments posted by themselves and other users. If a user is logged out, they will be redirected to log in when they click in the comment area.
