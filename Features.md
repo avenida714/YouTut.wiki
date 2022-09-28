@@ -35,3 +35,8 @@
 * Logged in users will see photos of those users they follow. 
 * Logged in users can see who follows them, and who they follow. 
 
+# Bonus Features
+### Search Bar
+### Playlists
+### Follows/Subscriptions
+
