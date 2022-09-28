@@ -14,9 +14,9 @@
 * Logged in users can *update* any information on the Tut they own.
 * Logged in users can *delete* a Tut they own.
 
-# Feature 2: Commenting on Images 
+# Feature 2: Commenting on Tuts 
 ### Expected experience for a user when interacting with comments:
-* Logged in users can *create* a comment on any post.
+* Logged in users can *create* a comment on any Tut.
 * Users can *read* comments from other users.
 * Logged in users can *update* comments they own.
 * Logged in users can *delete* comments they own.
