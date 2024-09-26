@@ -33,3 +33,32 @@ Delete Comment (DELETE /comments/<int:id>)
 
     Description: Deletes a comment if the user is the author.
     Response: Success message or authorization error.
+
+
+# Tut Routes
+Get All Tuts (GET /tuts/all)
+
+    Description: Retrieves all tutorial videos.
+    Response: List of tutorials.
+
+Get One Tut (GET /tuts/<int:id>)
+
+    Description: Retrieves a tutorial by ID.
+    Response: Tutorial object.
+
+Create Tut (POST /tuts)
+
+    Description: Creates a new tutorial video.
+    Body: { tut_title, tut_video, description, thumbnail_pic }
+    Response: Created tutorial or validation error.
+
+Delete Tut (DELETE /tuts/<int:id>)
+
+    Description: Deletes a tutorial if the user is the owner.
+    Response: Success message or authorization error.
+
+Update Tut (PATCH /tuts/<int:id>/update)
+
+    Description: Updates a tutorial's details.
+    Body: { tut_title, tut_description }
+    Response: Updated tutorial or validation error.
