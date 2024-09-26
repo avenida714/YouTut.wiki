@@ -35,8 +35,15 @@
 * Logged in users will see photos of those users they follow. 
 * Logged in users can see who follows them, and who they follow. 
 
-# Bonus Features
-### Search Bar
+# Feature 5: Search Bar
+### Expected experience for users with the search bar:
+* Logged in users can easily locate the search bar at the top of the page
+* Logged in users can write search terms to find relevant Tuts
+* Upon searching, Logged in users will be given a list of Tuts that match the search terms.
+* Logged in users can click these videos from this list and watch the found Tut.
+
+# Possible Future Features
+
 ### Playlists
 ### Follows/Subscriptions
 
