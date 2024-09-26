@@ -90,12 +90,17 @@ Like a Tut (POST /tuts/<int:id>/tut_likes)
     Frontend Usage: The likeATut() thunk dispatches the LIKE_TUT action to update the liked status of the tut.
     Response: Updated tut object with the new like status.
 # User Routes
-    Get All Users (GET /users)
-        Description: Retrieves a list of all users.
-        Response: List of users.
-    Get One User (GET /users/<int:id>)
-        Description: Retrieves a user by ID.
-        Response: User object or error if not found.
+Get All Users (GET /users)
+
+    Description: Fetches a list of all users on YouTut.
+    Frontend Usage: The Redux store can use a custom thunk (not present in your code yet) to dispatch an action storing all users in the app state.
+    Response: List of users.
+
+Get One User (GET /users/<int:id>)
+
+    Description: Fetches a single user by their ID.
+    Frontend Usage: The loadUserRequest() thunk dispatches the LOAD_USER action to store the user in Redux.
+    Response: User object.
 
 # Error Handling
 
