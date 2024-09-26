@@ -62,3 +62,18 @@ Update Tut (PATCH /tuts/<int:id>/update)
     Description: Updates a tutorial's details.
     Body: { tut_title, tut_description }
     Response: Updated tutorial or validation error.
+
+# User Routes
+    Get All Users (GET /users)
+        Description: Retrieves a list of all users.
+        Response: List of users.
+    Get One User (GET /users/<int:id>)
+        Description: Retrieves a user by ID.
+        Response: User object or error if not found.
+
+# Error Handling
+
+    403 Forbidden: User is unauthorized for the action.
+    404 Not Found: Resource does not exist.
+    400 Bad Request: Validation errors.
+
