@@ -66,6 +66,8 @@ This document outlines the API routes available in my **YouTut** project. It inc
 
 6. **Delete a Tut (DELETE `/tuts/<int:id>`)**  
    - **Description**: Deletes a tutorial if the user is the owner.
+   - **Authentication required**: Yes
+   - **Authorization**: The user must be the owner/creator of the Tut.
    - **Frontend Usage**: The `deleteTut()` thunk dispatches the `DELETE_TUT` action to remove the tut from Redux.
    - **Response**: Success message or error.
 
