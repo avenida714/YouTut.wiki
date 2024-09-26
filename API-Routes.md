@@ -60,6 +60,8 @@ This document outlines the API routes available in my **YouTut** project. It inc
 
 5. **Update a Tut (PATCH `/tuts/<int:id>/update`)**  
    - **Description**: Updates the details of an existing tut.
+   - **Authentication required**: Yes
+   - **Authorization**: The user must be the owner/creator of the Tut.
    - **Frontend Usage**: The `editTut()` thunk dispatches the `CREATE_TUT` action with the updated tut data.
    - **Body**: FormData with updated fields.
    - **Response**: Updated tut object.
