@@ -106,7 +106,7 @@ This document outlines the API routes available in my **YouTut** project. It inc
 
 1. **Get All Users (GET `/users`)**  
    - **Description**: Fetches a list of all users on YouTut.
-   - **Frontend Usage**: The Redux store can use a custom thunk (not present in your code yet) to dispatch an action storing all users in the app state.
+   - **Frontend Usage**: The Redux store can use a custom thunk to dispatch an action storing all users in the app state.
    - **Response**: List of users.
 
 2. **Get One User (GET `/users/<int:id>`)**  
