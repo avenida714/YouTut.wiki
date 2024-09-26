@@ -21,3 +21,15 @@ Sign Up (POST /signup)
     Description: Creates a new user and logs them in.
     Body: { username, email, password }
     Response: New user object or validation error.
+
+# Comment Routes
+Edit Comment (PUT /comments/<int:id>)
+
+    Description: Edits a comment if the user is the author.
+    Body: { comment }
+    Response: Updated comment or authorization error.
+
+Delete Comment (DELETE /comments/<int:id>)
+
+    Description: Deletes a comment if the user is the author.
+    Response: Success message or authorization error.
