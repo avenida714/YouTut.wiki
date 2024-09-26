@@ -2,7 +2,7 @@
 # YouTut API Documentation
 
 ## Overview
-This document outlines the API routes available in the **YouTut** project. It includes routes for authentication, tutorials (Tuts), comments, and user management. The frontend interacts with the backend using React/Redux to fetch and manipulate data.
+This document outlines the API routes available in my **YouTut** project. It includes routes for authentication, tutorials (Tuts), comments, and user management. The frontend interacts with the backend using React/Redux to fetch, store, and manipulate data.
 
 ## Authentication Routes
 
