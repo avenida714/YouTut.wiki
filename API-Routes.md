@@ -96,14 +96,14 @@ This document outlines the API routes available in my **YouTut** project. It inc
 3. **Update a Comment (PUT `/comments/<int:id>`)**  
    - **Description**: Updates an existing comment by ID.
    - **Authentication required**: Yes
-   - **Authorization**: The user must be the owner/creator of the Tut.
+   - **Authorization**: The user must be the writer/poster/owner of the comment.
    - **Frontend Usage**: The `updateAComment()` thunk dispatches the `UPDATE_COMMENT` action to store the updated comment in Redux.
    - **Body**: `{ comment }`
    - **Response**: Updated comment.
 
 4. **Delete a Comment (DELETE `/comments/<int:id>`)**  
    - **Authentication required**: Yes
-   - **Authorization**: The user must be the owner/creator of the Tut.
+   - **Authorization**: The user must be the writer/poster/owner of the comment.
    - **Description**: Deletes a comment by its ID.
    - **Frontend Usage**: The `deleteAComment()` thunk dispatches the `DELETE_COMMENT` action to remove the comment from Redux.
    - **Response**: Success message or error.
